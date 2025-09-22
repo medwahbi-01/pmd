@@ -1,0 +1,21 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:net.sourceforge.pmd.lang.apex.ast/ASTLiteralExpression.LiteralType///PointingToDeclaration/net/sourceforge/pmd/lang/apex/ast/ASTLiteralExpression.LiteralType.html
+$dokka.location:net.sourceforge.pmd.lang.apex.metrics.internal/CognitiveComplexityVisitor.State///PointingToDeclaration/net/sourceforge/pmd/lang/apex/metrics/internal/CognitiveComplexityVisitor.State.html
+$dokka.location:net.sourceforge.pmd.lang.apex.rule.internal/AbstractCounterCheckRule.AbstractLineLengthCheckRule///PointingToDeclaration/net/sourceforge/pmd/lang/apex/rule/internal/AbstractCounterCheckRule.AbstractLineLengthCheckRule.html
+net.sourceforge.pmd.lang.apex
+net.sourceforge.pmd.lang.apex.ast
+net.sourceforge.pmd.lang.apex.cpd
+net.sourceforge.pmd.lang.apex.internal
+net.sourceforge.pmd.lang.apex.metrics
+net.sourceforge.pmd.lang.apex.metrics.internal
+net.sourceforge.pmd.lang.apex.multifile
+net.sourceforge.pmd.lang.apex.rule
+net.sourceforge.pmd.lang.apex.rule.bestpractices
+net.sourceforge.pmd.lang.apex.rule.codestyle
+net.sourceforge.pmd.lang.apex.rule.design
+net.sourceforge.pmd.lang.apex.rule.documentation
+net.sourceforge.pmd.lang.apex.rule.errorprone
+net.sourceforge.pmd.lang.apex.rule.internal
+net.sourceforge.pmd.lang.apex.rule.performance
+net.sourceforge.pmd.lang.apex.rule.security

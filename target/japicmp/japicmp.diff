@@ -1,0 +1,95 @@
+Comparing source compatibility of C:\pmd\pmd-apex\target\pmd-apex-7.17.0.jar against C:\Users\moham\.m2\repository\net\sourceforge\pmd\pmd-apex\7.16.0\pmd-apex-7.16.0.jar
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.codestyle.AnnotationsNamingConventionsRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) AnnotationsNamingConventionsRule()
+	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTAnnotation, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexCommandScheduleInjectionRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexCommandScheduleInjectionRule()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTVariableDeclaration, java.lang.Object)
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTAssignmentExpression, java.lang.Object)
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTFieldDeclaration, java.lang.Object)
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTMethodCallExpression, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexDeprecatedApisRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexDeprecatedApisRule()
+	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTUserClass, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexEnhancedCRUDChecksRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexEnhancedCRUDChecksRule()
+	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTUserClass, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexInsecureDeserializationRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexInsecureDeserializationRule()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTMethodCallExpression, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexSensitiveLoggingRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexSensitiveLoggingRule()
+	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTUserClass, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexTaintSoqlRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexTaintSoqlRule()
+	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTUserClass, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexWeakAuthAndSharingRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexWeakAuthAndSharingRule()
+	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTUserClass, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.HardcodedSecretsAndNamedCredentialsRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) HardcodedSecretsAndNamedCredentialsRule()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTLiteralExpression, java.lang.Object)
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTMethodCallExpression, java.lang.Object)
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTFieldDeclaration, java.lang.Object)
+
+Semantic versioning suggestion: 0.1.0
