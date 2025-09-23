@@ -144,6 +144,7 @@ net\sourceforge\pmd\lang\apex\ast\ASTNewSetInitExpression.class
 net\sourceforge\pmd\lang\apex\ast\ASTModifierOrAnnotation.class
 net\sourceforge\pmd\lang\apex\rule\design\CognitiveComplexityRule.class
 net\sourceforge\pmd\lang\apex\rule\errorprone\AvoidStatefulDatabaseResultRule.class
+net\sourceforge\pmd\lang\apex\rule\security\ApexSSRFRiskRule.class
 net\sourceforge\pmd\lang\apex\ast\ASTInstanceOfExpression.class
 net\sourceforge\pmd\lang\apex\ast\ASTDmlUpdateStatement.class
 net\sourceforge\pmd\lang\apex\ast\ASTStatementExecuted.class

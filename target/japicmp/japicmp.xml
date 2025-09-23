@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<japicmp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" accessModifier="PROTECTED" creationTimestamp="2025-09-19T18:01:00.557+0100" ignoreMissingClasses="false" ignoreMissingClassesByRegularExpressions="" newJar="C:\pmd\pmd-apex\target\pmd-apex-7.17.0.jar" newVersion="7.17.0" oldJar="C:\Users\moham\.m2\repository\net\sourceforge\pmd\pmd-apex\7.16.0\pmd-apex-7.16.0.jar" oldVersion="7.16.0" onlyBinaryIncompatibleModifications="false" onlyModifications="true" packagesExclude="@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;net.sourceforge.pmd.lang.apex.internal;net.sourceforge.pmd.lang.apex.internal;net.sourceforge.pmd.lang.apex.metrics.internal;net.sourceforge.pmd.lang.apex.metrics.internal;net.sourceforge.pmd.lang.apex.rule.internal;net.sourceforge.pmd.lang.apex.rule.internal" packagesInclude="all" semanticVersioning="0.1.0" title="Comparing source compatibility of C:\pmd\pmd-apex\target\pmd-apex-7.17.0.jar against C:\Users\moham\.m2\repository\net\sourceforge\pmd\pmd-apex\7.16.0\pmd-apex-7.16.0.jar" xsi:noNamespaceSchemaLocation="japicmp.xsd">
+<japicmp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" accessModifier="PROTECTED" creationTimestamp="2025-09-23T17:25:43.945+0200" ignoreMissingClasses="false" ignoreMissingClassesByRegularExpressions="" newJar="C:\pmd\target\pmd-apex-7.17.0.jar" newVersion="7.17.0" oldJar="C:\Users\PC TEST\.m2\repository\net\sourceforge\pmd\pmd-apex\7.16.0\pmd-apex-7.16.0.jar" oldVersion="7.16.0" onlyBinaryIncompatibleModifications="false" onlyModifications="true" packagesExclude="@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.Experimental;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;@net.sourceforge.pmd.annotation.InternalApi;net.sourceforge.pmd.lang.apex.internal;net.sourceforge.pmd.lang.apex.internal;net.sourceforge.pmd.lang.apex.metrics.internal;net.sourceforge.pmd.lang.apex.metrics.internal;net.sourceforge.pmd.lang.apex.rule.internal;net.sourceforge.pmd.lang.apex.rule.internal" packagesInclude="all" semanticVersioning="0.1.0" title="Comparing source compatibility of C:\pmd\target\pmd-apex-7.17.0.jar against C:\Users\PC TEST\.m2\repository\net\sourceforge\pmd\pmd-apex\7.16.0\pmd-apex-7.16.0.jar" xsi:noNamespaceSchemaLocation="japicmp.xsd">
     <classes>
         <class binaryCompatible="true" changeStatus="NEW" fullyQualifiedName="net.sourceforge.pmd.lang.apex.rule.codestyle.AnnotationsNamingConventionsRule" javaObjectSerializationCompatible="NOT_SERIALIZABLE" javaObjectSerializationCompatibleAsString="not serializable" sourceCompatible="true">
             <annotations/>
@@ -729,6 +729,125 @@
                     </returnType>
                 </method>
                 <method binaryCompatible="true" changeStatus="NEW" name="visit" newLineNumber="37" oldLineNumber="n.a." sourceCompatible="true">
+                    <annotations/>
+                    <attributes>
+                        <attribute changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+                    </attributes>
+                    <compatibilityChanges>
+                        <compatibilityChange binaryCompatible="true" sourceCompatible="true" type="METHOD_ADDED_TO_PUBLIC_CLASS"/>
+                    </compatibilityChanges>
+                    <exceptions/>
+                    <genericTemplates/>
+                    <modifiers>
+                        <modifier changeStatus="NEW" newValue="NON_FINAL" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_STATIC" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="PUBLIC" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_ABSTRACT" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_BRIDGE" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+                    </modifiers>
+                    <parameters>
+                        <parameter binaryCompatible="true" changeStatus="UNCHANGED" sourceCompatible="true" templateName="N/A" type="net.sourceforge.pmd.lang.apex.ast.ASTUserClass">
+                            <compatibilityChanges/>
+                            <newGenericTypes/>
+                            <oldGenericTypes/>
+                        </parameter>
+                        <parameter binaryCompatible="true" changeStatus="UNCHANGED" sourceCompatible="true" templateName="N/A" type="java.lang.Object">
+                            <compatibilityChanges/>
+                            <newGenericTypes/>
+                            <oldGenericTypes/>
+                        </parameter>
+                    </parameters>
+                    <returnType binaryCompatible="true" changeStatus="NEW" newValue="java.lang.Object" oldValue="n.a." sourceCompatible="true">
+                        <compatibilityChanges/>
+                        <newGenericTypes/>
+                        <oldGenericTypes/>
+                    </returnType>
+                </method>
+            </methods>
+            <modifiers>
+                <modifier changeStatus="NEW" newValue="NON_FINAL" oldValue="n.a."/>
+                <modifier changeStatus="NEW" newValue="NON_STATIC" oldValue="n.a."/>
+                <modifier changeStatus="NEW" newValue="PUBLIC" oldValue="n.a."/>
+                <modifier changeStatus="NEW" newValue="NON_ABSTRACT" oldValue="n.a."/>
+                <modifier changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+            </modifiers>
+            <serialVersionUid serialVersionUidDefaultNew="n.a." serialVersionUidDefaultOld="n.a." serialVersionUidInClassNew="n.a." serialVersionUidInClassOld="n.a." serializableNew="false" serializableOld="false"/>
+            <superclass binaryCompatible="true" changeStatus="NEW" sourceCompatible="true" superclassNew="net.sourceforge.pmd.lang.apex.rule.AbstractApexRule" superclassOld="n.a.">
+                <compatibilityChanges/>
+            </superclass>
+        </class>
+        <class binaryCompatible="true" changeStatus="NEW" fullyQualifiedName="net.sourceforge.pmd.lang.apex.rule.security.ApexSSRFRiskRule" javaObjectSerializationCompatible="NOT_SERIALIZABLE" javaObjectSerializationCompatibleAsString="not serializable" sourceCompatible="true">
+            <annotations/>
+            <attributes>
+                <attribute changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+            </attributes>
+            <classFileFormatVersion changeStatus="NEW" majorVersionNew="52" majorVersionOld="-1" minorVersionNew="0" minorVersionOld="-1"/>
+            <classType changeStatus="NEW" newType="CLASS" oldType="n.a."/>
+            <compatibilityChanges>
+                <compatibilityChange binaryCompatible="true" sourceCompatible="true" type="INTERFACE_ADDED"/>
+            </compatibilityChanges>
+            <constructors>
+                <constructor binaryCompatible="true" changeStatus="NEW" name="ApexSSRFRiskRule" newLineNumber="13" oldLineNumber="n.a." sourceCompatible="true">
+                    <annotations/>
+                    <attributes>
+                        <attribute changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+                    </attributes>
+                    <compatibilityChanges/>
+                    <exceptions/>
+                    <genericTemplates/>
+                    <modifiers>
+                        <modifier changeStatus="NEW" newValue="NON_FINAL" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_STATIC" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="PUBLIC" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_ABSTRACT" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_BRIDGE" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+                    </modifiers>
+                    <parameters/>
+                </constructor>
+            </constructors>
+            <fields/>
+            <genericTemplates/>
+            <interfaces>
+                <interface binaryCompatible="true" changeStatus="NEW" fullyQualifiedName="net.sourceforge.pmd.lang.ast.AstVisitor" sourceCompatible="true">
+                    <compatibilityChanges/>
+                </interface>
+                <interface binaryCompatible="true" changeStatus="NEW" fullyQualifiedName="net.sourceforge.pmd.lang.rule.Rule" sourceCompatible="true">
+                    <compatibilityChanges/>
+                </interface>
+                <interface binaryCompatible="true" changeStatus="NEW" fullyQualifiedName="net.sourceforge.pmd.properties.PropertySource" sourceCompatible="true">
+                    <compatibilityChanges/>
+                </interface>
+                <interface binaryCompatible="true" changeStatus="NEW" fullyQualifiedName="net.sourceforge.pmd.lang.apex.ast.ApexVisitor" sourceCompatible="true">
+                    <compatibilityChanges/>
+                </interface>
+            </interfaces>
+            <methods>
+                <method binaryCompatible="true" changeStatus="NEW" name="buildTargetSelector" newLineNumber="18" oldLineNumber="n.a." sourceCompatible="true">
+                    <annotations/>
+                    <attributes>
+                        <attribute changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+                    </attributes>
+                    <compatibilityChanges/>
+                    <exceptions/>
+                    <genericTemplates/>
+                    <modifiers>
+                        <modifier changeStatus="NEW" newValue="NON_FINAL" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_STATIC" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="PROTECTED" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_ABSTRACT" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_BRIDGE" oldValue="n.a."/>
+                        <modifier changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>
+                    </modifiers>
+                    <parameters/>
+                    <returnType binaryCompatible="true" changeStatus="NEW" newValue="net.sourceforge.pmd.lang.rule.RuleTargetSelector" oldValue="n.a." sourceCompatible="true">
+                        <compatibilityChanges/>
+                        <newGenericTypes/>
+                        <oldGenericTypes/>
+                    </returnType>
+                </method>
+                <method binaryCompatible="true" changeStatus="NEW" name="visit" newLineNumber="23" oldLineNumber="n.a." sourceCompatible="true">
                     <annotations/>
                     <attributes>
                         <attribute changeStatus="NEW" newValue="NON_SYNTHETIC" oldValue="n.a."/>

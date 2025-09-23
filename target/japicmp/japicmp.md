@@ -60,6 +60,7 @@
 | Added  | [net.sourceforge.pmd.lang.apex.rule.security.ApexDeprecatedApisRule] | ![Not serializable] | ![Interface added] ![Method added to public class] |
 | Added  | [net.sourceforge.pmd.lang.apex.rule.security.ApexEnhancedCRUDChecksRule] | ![Not serializable] | ![Interface added] ![Method added to public class] |
 | Added  | [net.sourceforge.pmd.lang.apex.rule.security.ApexInsecureDeserializationRule] | ![Not serializable] | ![Interface added] ![Method added to public class] |
+| Added  | [net.sourceforge.pmd.lang.apex.rule.security.ApexSSRFRiskRule]  | ![Not serializable] | ![Interface added] ![Method added to public class] |
 | Added  | [net.sourceforge.pmd.lang.apex.rule.security.ApexSensitiveLoggingRule] | ![Not serializable] | ![Interface added] ![Method added to public class] |
 | Added  | [net.sourceforge.pmd.lang.apex.rule.security.ApexTaintSoqlRule] | ![Not serializable] | ![Interface added] ![Method added to public class] |
 | Added  | [net.sourceforge.pmd.lang.apex.rule.security.ApexWeakAuthAndSharingRule] | ![Not serializable] | ![Interface added] ![Method added to public class] |
@@ -261,6 +262,44 @@ ___
 
 ___
 
+<a id="user-content-net.sourceforge.pmd.lang.apex.rule.security.apexssrfriskrule"></a>
+### `net.sourceforge.pmd.lang.apex.rule.security.ApexSSRFRiskRule`
+
+- [X] Binary-compatible
+- [X] Source-compatible
+- [X] Serialization-compatible
+
+| Status | Modifiers    | Type      | Name                   | Extends                  | JDK       | Serialization       | Compatibility Changes |
+|--------|--------------|-----------|------------------------|--------------------------|-----------|---------------------|-----------------------|
+| Added  | **`public`** | **Class** | **`ApexSSRFRiskRule`** | **[`AbstractApexRule`]** | **JDK 8** | ![Not serializable] | ![Interface added]    |
+
+
+#### Implemented Interfaces
+
+| Status | Interface                 | Compatibility Changes |
+|--------|---------------------------|-----------------------|
+| Added  | **[`ApexVisitor<P, R>`]** | ![No changes]         |
+| Added  | **[`AstVisitor<P, R>`]**  | ![No changes]         |
+| Added  | **[`Rule`]**              | ![No changes]         |
+| Added  | **[`PropertySource`]**    | ![No changes]         |
+
+
+#### Constructors
+
+| Status | Modifiers    | Generics | Constructor              | Annotations | Throws | Compatibility Changes |
+|--------|--------------|----------|--------------------------|-------------|--------|-----------------------|
+| Added  | **`public`** |          | **`ApexSSRFRiskRule`**() |             |        | ![No changes]         |
+
+
+#### Methods
+
+| Status | Modifiers       | Generics | Type                       | Method                                    | Annotations | Throws | Compatibility Changes |
+|--------|-----------------|----------|----------------------------|-------------------------------------------|-------------|--------|-----------------------|
+| Added  | **`protected`** |          | **[`RuleTargetSelector`]** | **`buildTargetSelector`**()               |             |        | ![No changes]         |
+| Added  | **`public`**    |          | **[`Object`]**             | **`visit`**([`ASTUserClass`], [`Object`]) |             |        | ![Method added to public class] |
+
+___
+
 <a id="user-content-net.sourceforge.pmd.lang.apex.rule.security.apexsensitiveloggingrule"></a>
 ### `net.sourceforge.pmd.lang.apex.rule.security.ApexSensitiveLoggingRule`
 
@@ -418,7 +457,7 @@ ___
 
 ___
 
-*Generated on: 2025-09-19 18:01:00.256+0100*.
+*Generated on: 2025-09-23 17:25:43.380+0200*.
 
 [Interface added]: https://img.shields.io/badge/Interface_added-orange "Interface added"
 [Method added to public class]: https://img.shields.io/badge/Method_added_to_public_class-yellow "Method added to public class"
@@ -443,6 +482,7 @@ ___
 [net.sourceforge.pmd.lang.apex.rule.security.ApexDeprecatedApisRule]: #user-content-net.sourceforge.pmd.lang.apex.rule.security.apexdeprecatedapisrule
 [net.sourceforge.pmd.lang.apex.rule.security.ApexEnhancedCRUDChecksRule]: #user-content-net.sourceforge.pmd.lang.apex.rule.security.apexenhancedcrudchecksrule
 [net.sourceforge.pmd.lang.apex.rule.security.ApexInsecureDeserializationRule]: #user-content-net.sourceforge.pmd.lang.apex.rule.security.apexinsecuredeserializationrule
+[net.sourceforge.pmd.lang.apex.rule.security.ApexSSRFRiskRule]: #user-content-net.sourceforge.pmd.lang.apex.rule.security.apexssrfriskrule
 [net.sourceforge.pmd.lang.apex.rule.security.ApexSensitiveLoggingRule]: #user-content-net.sourceforge.pmd.lang.apex.rule.security.apexsensitiveloggingrule
 [net.sourceforge.pmd.lang.apex.rule.security.ApexTaintSoqlRule]: #user-content-net.sourceforge.pmd.lang.apex.rule.security.apextaintsoqlrule
 [net.sourceforge.pmd.lang.apex.rule.security.ApexWeakAuthAndSharingRule]: #user-content-net.sourceforge.pmd.lang.apex.rule.security.apexweakauthandsharingrule

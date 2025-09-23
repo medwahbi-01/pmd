@@ -1,4 +1,4 @@
-Comparing source compatibility of C:\pmd\pmd-apex\target\pmd-apex-7.17.0.jar against C:\Users\moham\.m2\repository\net\sourceforge\pmd\pmd-apex\7.16.0\pmd-apex-7.16.0.jar
+Comparing source compatibility of C:\pmd\target\pmd-apex-7.17.0.jar against C:\Users\PC TEST\.m2\repository\net\sourceforge\pmd\pmd-apex\7.16.0\pmd-apex-7.16.0.jar
 +++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.codestyle.AnnotationsNamingConventionsRule  (not serializable)
 	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
 	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
@@ -58,6 +58,16 @@ Comparing source compatibility of C:\pmd\pmd-apex\target\pmd-apex-7.17.0.jar aga
 	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
 	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
 	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexSensitiveLoggingRule()
+	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
+	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTUserClass, java.lang.Object)
++++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexSSRFRiskRule  (not serializable)
+	+++  CLASS FILE FORMAT VERSION: 52.0 <- n.a.
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.ast.AstVisitor
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.rule.Rule
+	+++  NEW INTERFACE: net.sourceforge.pmd.properties.PropertySource
+	+++  NEW INTERFACE: net.sourceforge.pmd.lang.apex.ast.ApexVisitor
+	+++  NEW SUPERCLASS: net.sourceforge.pmd.lang.apex.rule.AbstractApexRule
+	+++  NEW CONSTRUCTOR: PUBLIC(+) ApexSSRFRiskRule()
 	+++  NEW METHOD: PROTECTED(+) net.sourceforge.pmd.lang.rule.RuleTargetSelector buildTargetSelector()
 	+++  NEW METHOD: PUBLIC(+) java.lang.Object visit(net.sourceforge.pmd.lang.apex.ast.ASTUserClass, java.lang.Object)
 +++  NEW CLASS: PUBLIC(+) net.sourceforge.pmd.lang.apex.rule.security.ApexTaintSoqlRule  (not serializable)

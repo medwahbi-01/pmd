@@ -383,5 +383,16 @@ public without sharing class Foo {
           message="Usage of deprecated or insecure API detected. Update to a secure alternative.">
         <priority>3</priority>
     </rule>
+    <rule name="ApexSSRFRiskRule"
+          language="apex"
+          class="net.sourceforge.pmd.lang.apex.rule.security.ApexSSRFRiskRule"
+          message="Potential SSRF risk: avoid using untrusted input in setEndpoint()"
+          externalInfoUrl="https://pmd.github.io/latest/pmd_rules_apex_security.html#apexssrfriskrule">
+        <description>
+            Detects calls to HttpRequest.setEndpoint() that may lead to SSRF vulnerabilities
+            when the endpoint is derived from untrusted input.
+        </description>
+        <priority>2</priority>
+    </rule>
 
 </ruleset>
